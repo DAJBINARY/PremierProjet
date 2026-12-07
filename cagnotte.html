@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cagnotte</title>
+<link rel="stylesheet" type="text/css" href="cagnotte.css">
+</head>
+<body>
+<h1>Cagnotte</h1>
+<p>Montant collecté : <span id="total">0</span> €</p>
+<input type="number" id="montant" placeholder="Montant">
+<button onclick="participer()">Participer</button>
+<script>
+function participer() {
+  const total = document.getElementById("total");
+  const montant = Number(document.getElementById("montant").value) || 0;
+  total.textContent = Number(total.textContent) + montant;
+}
+</script>
+</body>
+</html>
